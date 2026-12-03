@@ -165,5 +165,154 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-03",
+ "d": "2026.12.03",
+ "era": "agent",
+ "cat": "industry",
+ "t": "Sanders Declares a National Emergency on AI",
+ "org": "sanders.senate.gov",
+ "s": "Hacker News 热门讨论（46 points，33 条评论）：Sanders Declares a National Emergency on AI",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "46",
+   "HN points"
+  ],
+  [
+   "33",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50739428"
+  ],
+  [
+   "原文",
+   "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-03",
+ "d": "2026.12.03",
+ "era": "agent",
+ "cat": "industry",
+ "t": "Iran threatens to attack AI data centers; US residents send facility addresses",
+ "org": "tomshardware.com",
+ "s": "Hacker News 热门讨论（42 points，21 条评论）：Iran threatens to attack AI data centers; US residents send facility addresses",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "42",
+   "HN points"
+  ],
+  [
+   "21",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50738805"
+  ],
+  [
+   "原文",
+   "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-02",
+ "d": "2026.12.02",
+ "era": "agent",
+ "cat": "science",
+ "t": "Grounded Policy Learning for Computer Use Agents",
+ "org": "arXiv",
+ "s": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are p…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.04357v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.04357v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-02",
+ "d": "2026.12.02",
+ "era": "agent",
+ "cat": "science",
+ "t": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+ "org": "arXiv",
+ "s": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.04348v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.04348v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-02",
+ "d": "2026.12.02",
+ "era": "agent",
+ "cat": "model",
+ "t": "SubQSavant: 4M Context Window LLM",
+ "org": "subq.ai",
+ "s": "Hacker News 热门讨论（57 points，15 条评论）：SubQSavant: 4M Context Window LLM",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "57",
+   "HN points"
+  ],
+  [
+   "15",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50731233"
+  ],
+  [
+   "原文",
+   "https://subq.ai/"
+  ]
+ ],
+ "auto": true
 }
 ]
