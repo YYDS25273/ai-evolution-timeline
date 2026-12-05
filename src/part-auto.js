@@ -165,5 +165,119 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-05",
+ "d": "2026.12.05",
+ "era": "agent",
+ "cat": "industry",
+ "t": "UBS: 3,302 billionaires now hold almost $20T wealth",
+ "org": "ubs.com",
+ "s": "Hacker News 热门讨论（62 points，78 条评论）：UBS: 3,302 billionaires now hold almost $20T wealth",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "62",
+   "HN points"
+  ],
+  [
+   "78",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50770069"
+  ],
+  [
+   "原文",
+   "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-04",
+ "d": "2026.12.04",
+ "era": "agent",
+ "cat": "model",
+ "t": "C64 3D first person game written in assembly by an LLM",
+ "org": "github.com",
+ "s": "Hacker News 热门讨论（124 points，50 条评论）：C64 3D first person game written in assembly by an LLM",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "124",
+   "HN points"
+  ],
+  [
+   "50",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50765708"
+  ],
+  [
+   "原文",
+   "https://github.com/needlestack/lest-c64"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-03",
+ "d": "2026.12.03",
+ "era": "agent",
+ "cat": "science",
+ "t": "Learning to Learn Experiential Knowledge",
+ "org": "arXiv",
+ "s": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form te…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.06319v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.06319v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-03",
+ "d": "2026.12.03",
+ "era": "agent",
+ "cat": "science",
+ "t": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+ "org": "arXiv",
+ "s": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabli…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.06318v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.06318v1"
+  ]
+ ],
+ "auto": true
 }
 ]
