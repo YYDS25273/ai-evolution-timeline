@@ -165,5 +165,154 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-11",
+ "d": "2026.12.11",
+ "era": "agent",
+ "cat": "model",
+ "t": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+ "org": "artificialanalysis.ai",
+ "s": "Hacker News 热门讨论（188 points，63 条评论）：GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "188",
+   "HN points"
+  ],
+  [
+   "63",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50859326"
+  ],
+  [
+   "原文",
+   "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-11",
+ "d": "2026.12.11",
+ "era": "agent",
+ "cat": "model",
+ "t": "Google raises Gemini 4 prices by 25%",
+ "org": "aistudio.google.com",
+ "s": "Hacker News 热门讨论（35 points，7 条评论）：Google raises Gemini 4 prices by 25%",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "35",
+   "HN points"
+  ],
+  [
+   "7",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50858149"
+  ],
+  [
+   "原文",
+   "https://aistudio.google.com/docs/changelog"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-11",
+ "d": "2026.12.11",
+ "era": "agent",
+ "cat": "model",
+ "t": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+ "org": "arxiv.org",
+ "s": "Hacker News 热门讨论（170 points，37 条评论）：Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "170",
+   "HN points"
+  ],
+  [
+   "37",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50855968"
+  ],
+  [
+   "原文",
+   "https://arxiv.org/abs/2509.24372"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-10",
+ "d": "2026.12.10",
+ "era": "agent",
+ "cat": "science",
+ "t": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+ "org": "arXiv",
+ "s": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. C…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.17347v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.17347v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-10",
+ "d": "2026.12.10",
+ "era": "agent",
+ "cat": "science",
+ "t": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+ "org": "arXiv",
+ "s": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restri…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.17340v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.17340v1"
+  ]
+ ],
+ "auto": true
 }
 ]
