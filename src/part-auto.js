@@ -165,5 +165,49 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-17",
+ "d": "2026.12.17",
+ "era": "agent",
+ "cat": "science",
+ "t": "Joint Discrete Diffusion",
+ "org": "arXiv",
+ "s": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.29437v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.29437v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-17",
+ "d": "2026.12.17",
+ "era": "agent",
+ "cat": "science",
+ "t": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+ "org": "arXiv",
+ "s": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visua…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.29424v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.29424v1"
+  ]
+ ],
+ "auto": true
 }
 ]
