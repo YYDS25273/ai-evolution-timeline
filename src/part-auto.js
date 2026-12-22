@@ -165,5 +165,84 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-21",
+ "d": "2026.12.21",
+ "era": "agent",
+ "cat": "science",
+ "t": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+ "org": "arXiv",
+ "s": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads …",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.35501v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.35501v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-21",
+ "d": "2026.12.21",
+ "era": "agent",
+ "cat": "science",
+ "t": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+ "org": "arXiv",
+ "s": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agen…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.35488v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.35488v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-21",
+ "d": "2026.12.21",
+ "era": "agent",
+ "cat": "model",
+ "t": "Upload your agent logs to accelerate open-source LLM research",
+ "org": "commontraces.org",
+ "s": "Hacker News 热门讨论（857 points，256 条评论）：Upload your agent logs to accelerate open-source LLM research",
+ "x": "自动收录自 Hacker News 的公开条目。原文与讨论页见下方；该条目尚未经过人工事实核查，合并 PR 前请复核事实、措辞与来源。",
+ "n": [
+  [
+   "857",
+   "HN points"
+  ],
+  [
+   "256",
+   "评论"
+  ]
+ ],
+ "tags": [
+  "自动收录",
+  "Hacker News"
+ ],
+ "src": [
+  [
+   "Hacker News 讨论",
+   "https://news.ycombinator.com/item?id=50996047"
+  ],
+  [
+   "原文",
+   "https://commontraces.org/"
+  ]
+ ],
+ "auto": true
 }
 ]
