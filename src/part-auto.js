@@ -165,5 +165,49 @@
   ]
  ],
  "auto": true
+},
+{
+ "dt": "2026-12-24",
+ "d": "2026.12.24",
+ "era": "agent",
+ "cat": "science",
+ "t": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+ "org": "arXiv",
+ "s": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.41450v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.41450v1"
+  ]
+ ],
+ "auto": true
+},
+{
+ "dt": "2026-12-24",
+ "d": "2026.12.24",
+ "era": "agent",
+ "cat": "science",
+ "t": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+ "org": "arXiv",
+ "s": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator…",
+ "x": "自动收录自 arXiv 最新论文列表（http://arxiv.org/abs/2612.41437v1）。论文尚未经过同行评审或人工事实核查，合并 PR 前请复核摘要、结论与来源。",
+ "tags": [
+  "自动收录",
+  "arXiv",
+  "论文"
+ ],
+ "src": [
+  [
+   "arXiv 摘要",
+   "http://arxiv.org/abs/2612.41437v1"
+  ]
+ ],
+ "auto": true
 }
 ]
